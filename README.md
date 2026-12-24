@@ -13,6 +13,8 @@
   <p><a href="https://magna-nz.github.io/tallybook/">Documentation</a></p>
 </div>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-magna-nz-tallybook-96538af9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-magna-nz-tallybook-96538af9)
+
 <br />
 
 No proxy, no API key, nothing leaves your machine. Run it as a CLI, open the same report in your
